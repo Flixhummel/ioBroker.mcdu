@@ -162,7 +162,7 @@ For detailed changelog see [CHANGELOG.md](CHANGELOG.md).
 ## License
 MIT License
 
-Copyright (c) 2026 Flixhummel <hummelimages@googlemail.com>
+Copyright (c) 2026-2027 Flixhummel <hummelimages@googlemail.com>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
